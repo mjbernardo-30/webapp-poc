@@ -1,0 +1,32 @@
+﻿@model IReadOnlyList<OrderSummary>
+@{
+    ViewData["Title"] = "Orders";
+}
+
+<h2>Orders</h2>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Order ID</th>
+            <th>Trade date</th>
+            <th>Fund</th>
+            <th>Type</th>
+            <th class="text-end">Amount</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            <tr>
+                <td><a asp-action="Details" asp-route-id="@o.OrderId">@o.OrderId</a></td>
+                <td>@o.TradeDate.ToString("dd MMM yyyy")</td>
+                <td>@o.FundName</td>
+                <td>@o.Type</td>
+                <td class="text-end">@o.Amount.ToString("N2")</td>
+                <td>@o.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

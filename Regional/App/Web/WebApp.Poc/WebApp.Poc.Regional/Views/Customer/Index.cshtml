@@ -1,0 +1,17 @@
+﻿@model CustomerProfile
+@{
+    ViewData["Title"] = "Customer";
+}
+
+<h2>Customer profile</h2>
+
+<dl class="row">
+    <dt class="col-sm-3">Customer ID</dt>
+    <dd class="col-sm-9">@Model.CustomerId</dd>
+    <dt class="col-sm-3">Name</dt>
+    <dd class="col-sm-9">@Model.Name</dd>
+    <dt class="col-sm-3">Segment</dt>
+    <dd class="col-sm-9">@Model.Segment</dd>
+    <dt class="col-sm-3">Risk profile</dt>
+    <dd class="col-sm-9">@Model.RiskProfile</dd>
+</dl>

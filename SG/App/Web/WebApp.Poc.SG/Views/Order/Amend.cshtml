@@ -1,0 +1,22 @@
+﻿@model AmendOrder
+@{
+    ViewData["Title"] = $"Amend {Model.OrderId}";
+}
+
+<h2>Amend order @Model.OrderId</h2>
+<p class="text-muted">@Model.FundName &middot; current amount @Model.CurrentAmount.ToString("N2")</p>
+
+<form asp-controller="SgOrder" asp-action="Amend" asp-route-id="@Model.OrderId" method="post" class="col-md-4">
+    <input type="hidden" asp-for="OrderId" />
+    <input type="hidden" asp-for="FundName" />
+    <input type="hidden" asp-for="CurrentAmount" />
+
+    <div class="mb-3">
+        <label asp-for="NewAmount" class="form-label"></label>
+        <input asp-for="NewAmount" class="form-control" />
+        <span asp-validation-for="NewAmount" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit amendment</button>
+    <a asp-controller="Order" asp-action="Details" asp-route-id="@Model.OrderId" class="btn btn-link">Cancel</a>
+</form>

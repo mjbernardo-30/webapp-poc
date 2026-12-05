@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../../../../SG/App/Web/WebApp.Poc.BL.SG/WebApp.Poc.BL.SG.csproj" Id="81a6cc3e-892a-4d5d-85e6-d8aa630890c8" />
+  <Project Path="../../../../SG/App/Web/WebApp.Poc.SG/WebApp.Poc.SG.csproj" />
+  <Project Path="WebApp.Poc.BL/WebApp.Poc.BL.csproj" />
+  <Project Path="WebApp.Poc.Common/WebApp.Poc.Common.csproj" />
+  <Project Path="WebApp.Poc.Main/WebApp.Poc.Main.csproj" />
+  <Project Path="WebApp.Poc.Regional/WebApp.Poc.Regional.csproj" />
+</Solution>

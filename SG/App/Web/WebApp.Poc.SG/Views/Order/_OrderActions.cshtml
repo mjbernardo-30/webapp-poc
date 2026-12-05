@@ -1,0 +1,11 @@
+﻿@model OrderSummary
+@* Overrides Regional/Views/Order/_OrderActions.cshtml (same path; the host app wins). *@
+
+@if (Model.Status is "Pending" or "Processing")
+{
+    <div class="mb-3">
+        <a class="btn btn-primary" asp-controller="SgOrder" asp-action="Amend" asp-route-id="@Model.OrderId">
+            Amend order
+        </a>
+    </div>
+}
